@@ -6,7 +6,7 @@ It is your castle, and everyone else wants it. Place your weapons, point them at
 
 ## How to start on Windows
 
-1. Click `GetOffMyCastle-0.4.0.zip` on the download page.
+1. Click `GetOffMyCastle-0.5.0.zip` on the download page.
 2. Unpack the whole zip into a folder of your own.
 3. Open `GetOffMyCastle.exe`.
 
@@ -14,9 +14,9 @@ Windows shows a warning at the first start, because the game is new and has no p
 
 ## How to start on a Mac
 
-1. Click `GetOffMyCastle-0.4.0-mac.zip` on the download page and unpack it.
+1. Click `GetOffMyCastle-0.5.0-mac.zip` on the download page and unpack it.
 2. Drag "Get Off My Castle" into your Applications folder and open it.
-3. Your Mac warns you at the first start. Click Done, then go to System Settings > Privacy & Security and click Open Anyway.
+3. Your Mac warns you at the first start. Click Done (or Cancel), then go to System Settings > Privacy & Security and click Open Anyway.
 
 All steps are in "Read me first.txt" inside the zip.
 
